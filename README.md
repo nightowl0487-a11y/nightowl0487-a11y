@@ -6,15 +6,15 @@
 
 <h3 align="center">AI ML ENGINEER , GENERATIVE AI ENGINEER</h3>
 
-<!-- Large Banner Image -->
+<!-- My Custom AI Banner -->
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=1200&auto=format&fit=crop" width="100%" alt="AI Banner" />
+  <img src="https://raw.githubusercontent.com/nightowl0487-a11y/nightowl0487-a11y/main/banner.png" width="100%" alt="AI Banner" />
 </p>
 
 <!-- Profile Views & Followers Badges -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nightowl0487-a1ty&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/nightowl0487-a1ty?label=Followers&style=flat-square&color=black" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=nightowl0487-a11y&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/nightowl0487-a11y?label=Followers&style=flat-square&color=black" alt="Followers" />
 </p>
 
 ---
