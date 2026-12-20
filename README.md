@@ -27,3 +27,37 @@
 - 🌱 Currently learning **TypeScript, NestJS, PostgreSQL & Generative AI**
 - 💬 Ask me about **Backend Development, AI Engineering, and Automation**
 - 📫 Reach me at: **nightowl0487@gmail.com**
+
+---
+
+### 🛠 Tech Stack & Skills
+
+<h4 align="center">💻 Programming Languages:</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,c,cpp&theme=dark&perline=10" />
+</p>
+
+<h4 align="center">🌐 Frontend Development:</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind&theme=dark&perline=10" />
+</p>
+
+<h4 align="center">⚙️ Backend Development:</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=django,graphql,nodejs,express,flask,fastapi&theme=dark&perline=10" />
+</p>
+
+<h4 align="center">🤖 AI & Machine Learning:</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,anaconda&theme=dark&perline=10" />
+</p>
+
+<h4 align="center">🗄 Databases:</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,redis,firebase&theme=dark&perline=10" />
+</p>
+
+<h4 align="center">🔧 Tools & Technologies:</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,vscode,vim,git,github,linux,bash&theme=dark&perline=10" />
+</p>
