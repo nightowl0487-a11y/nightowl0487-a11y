@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=36BCF7&center=true&vCenter=true&width=750&lines=Backend+Developer;AI+%26+Automation+Engineer;Always+Learning+%26+Building" alt="Typing SVG" />
 </p>
 
-<h3 align="center">AI ML ENGINEER , GENERATIVE AI ENGINEER</h3>
+<h3 align="center">AI Developer |  Full-Stack Developer</h3>
 
 <!-- My Custom AI Banner -->
 <p align="center">
